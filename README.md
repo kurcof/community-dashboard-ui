@@ -6,3 +6,4 @@ Interfaz web en modo oscuro para visualizar métricas clave de comunidad y alter
 - Diseño oscuro moderno con CSS Grid y variables CSS nativas.
 - Botones interactivos para activar/desactivar módulos al instante.
 - Base limpia para conectar a un backend en Flask, FastAPI, Node.js o Express.
+[https://kurcof.github.io/community-dashboard-ui/](https://kurcof.github.io/community-dashboard-ui/)
